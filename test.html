@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="test.css">
+    <title>TNG CAFE</title>
+</head>
+<body>
+
+    <header>
+        <h1>TNG CAFE</h1>
+        <p>心安らぐ一杯をあなたに</p>
+        <nav>
+            <ul>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About Us</h2>
+            <p>TNGCafeは自然の香りに包まれたリラックス空間を提供しています。<br>
+               自家焙煎コーヒーと手作りスイーツで、穏やかな時間をお過ごしください。
+            </p>
+            <img src="img/cafe.jpg" alt="店内の様子" width="500">
+        </section>
+
+        <hr style="display: none;"> <section id="menu">
+            <h2>Menu</h2>
+            <div class="menu-list">
+                <div class="menu-card">
+                  <img src="img/coffee.jpg" alt="ブレンドコーヒー">
+                  <p>ブレンドコーヒー</p>
+                </div>
+              
+                <div class="menu-card">
+                  <img src="img/cafelatte.jpg" alt="カフェラテ">
+                  <p>カフェラテ</p>
+                </div>
+              
+                <div class="menu-card">
+                  <img src="img/cake.jpg" alt="季節のケーキ">
+                  <p>季節のケーキ</p>
+                </div>
+              </div>
+        </section>
+
+        <hr style="display: none;"> <section id="contact">
+            <h2>Contact</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                  <label>お名前：</label>
+                  <input type="text" class="form-control">
+                </div>
+              
+                <div class="form-group">
+                  <label>メールアドレス：</label>
+                  <input type="email" class="form-control">
+                </div>
+              
+                <div class="form-group">
+                  <label>お問い合わせ内容：</label>
+                  <textarea class="form-control"></textarea>
+                </div>
+              
+                <button type="submit" class="submit-btn">送信</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 20○○ TNG cafe</p>
+    </footer>
+
+</body>
+</html>
